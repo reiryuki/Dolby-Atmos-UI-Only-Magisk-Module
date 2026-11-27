@@ -17,7 +17,7 @@ https://t.me/androidryukimodsdiscussions/66074
 
 ## Download Links and Changelog
 
-v2.4 https://github.com/reiryuki/Dolby-Atmos-UI-Only-Magisk-Module
+v2.4 https://move2link.co/773ef51
 - Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
 - Fix sepolicy denials in Android 17
 
