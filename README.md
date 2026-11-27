@@ -17,6 +17,10 @@ https://t.me/androidryukimodsdiscussions/66074
 
 ## Download Links and Changelog
 
+v2.4 https://github.com/reiryuki/Dolby-Atmos-UI-Only-Magisk-Module
+- Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
+- Fix sepolicy denials in Android 17
+
 v2.3 https://move2link.co/3ae251c
 - Update libmagiskpolicy.so from Magisk (debug) 31.0 (31000)
 - Add a new optional dolby.mod_xml to let you using your modified/custom dax-default.xml. Please read Optionals below.
@@ -57,11 +61,6 @@ v1.16
 v1.15
 - Redirect /storage/emulated to /data/media
 
-v1.14
-- Redirect /sdcard to /storage/emulated/"$UID"
-- Fix MagiskHide & SUList
-- Fix sepolicy denials
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
 
@@ -74,6 +73,7 @@ https://t.me/ryukinotes/97
 
 ## Optionals
 - https://t.me/ryukinotes/8
+- https://t.me/ryukinotes/101
 - Global: https://t.me/ryukinotes/35
 
 ## Troubleshootings
